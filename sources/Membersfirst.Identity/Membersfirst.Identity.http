@@ -1,0 +1,10 @@
+@Membersfirst.Identity_HostAddress = http://localhost:5087
+
+POST {{Membersfirst.Identity_HostAddress}}/v1/token/
+Accept: application/json
+
+{
+  UserName: "john",
+  Password: ""
+}
+###

@@ -1,0 +1,6 @@
+@Membersfirst.Transactions.Business.Api_HostAddress = http://localhost:5281
+
+GET {{Membersfirst.Transactions.Business.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,21 @@
+@Membersfirst.Transactions.System.Api_HostAddress = http://localhost:5217
+
+GET {{Membersfirst.Transactions.System.Api_HostAddress}}/v1/transactions/TX000001
+Accept: application/json
+
+###
+
+GET {{Membersfirst.Transactions.System.Api_HostAddress}}/v1/transactions/search?SubActionCode=SA0&SourceCode=SRC1&MinTransactionAmount=5000&MaxTransactionAmount=40000
+Accept: application/json
+
+###
+
+GET {{Membersfirst.Transactions.System.Api_HostAddress}}/v1/transactions/daterange?start=2020-05-06T22:24:55Z&end=2024-05-06T22:24:55Z
+Accept: application/json
+
+###
+
+GET {{Membersfirst.Transactions.System.Api_HostAddress}}/v1/transactions/account/ACCT000001
+Accept: application/json
+
+###

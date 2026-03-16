@@ -1,0 +1,6 @@
+@Membersfirst.Users.System.Api_HostAddress = http://localhost:5081
+
+GET {{Membersfirst.Users.System.Api_HostAddress}}/v1/accounts/9188040d-6c67-4c5b-b112-36a304b66dad
+Accept: application/json
+
+###

@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/SolutionItems/">
+    <File Path="code-to-reuse.cs" />
+    <File Path="sql-scripts/create-transactions-table-and-seed-sql-ver.sql" />
+    <File Path="sql-scripts/create-transactions-table-and-seed.sql" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Membersfirst.Transactions.System.Api.Tests/Membersfirst.Transactions.System.Api.Tests.csproj" Id="6731df8a-1267-4e37-8f10-8a948f6d3785" />
+  </Folder>
+  <Project Path="sources/Membersfirst.Identity/Membersfirst.Identity.csproj" />
+  <Project Path="sources/Membersfirst.Transactions.Business.Api/Membersfirst.Transactions.Business.Api.csproj" />
+  <Project Path="sources/Membersfirst.Transactions.Experience.Api/Membersfirst.Transactions.Experience.Api.csproj" />
+  <Project Path="sources/Membersfirst.Transactions.Orchestration/Membersfirst.Transactions.Orchestration.AppHost/Membersfirst.Transactions.Orchestration.AppHost.csproj" Id="77b719d5-46dc-4408-9370-722ba513f1a4" />
+  <Project Path="sources/Membersfirst.Transactions.Orchestration/Membersfirst.Transactions.Orchestration.ServiceDefaults/Membersfirst.Transactions.Orchestration.ServiceDefaults.csproj" />
+  <Project Path="sources/Membersfirst.Transactions.System.Api/Membersfirst.Transactions.System.Api.csproj" />
+  <Project Path="sources/Membersfirst.Users.System.Api/Membersfirst.Users.System.Api.csproj" />
+</Solution>
